@@ -1,56 +1,56 @@
 export const seedEvents = [
   {
-    title: "Siber Güvenlik ve Ağ Analizi Semineri",
+    title: "Kariyer Günleri 2026",
     category: "Seminer",
-    capacity: 120,
-    date: "2026-10-12",
+    date: "12-10-2026",
     time: "14:00",
     location: "A Blok Konferans Salonu",
-    description: "Siber güvenlik alanında güncel tehditler, sızma testleri ve ağ güvenlik protokolleri üzerine interaktif sunum."
+    description: "Kariyer Günleri 2026 kapsamında farklı sektörlerden önde gelen şirket temsilcileri öğrencilerimizle bir araya gelecektir.",
+    capacity: 120
   },
   {
-    title: "Gömülü Sistemler ve AVR Atölyesi",
+    title: "Robotik Atölyesi",
     category: "Atölye",
-    capacity: 40,
-    date: "2026-10-20",
+    date: "20-10-2026",
     time: "10:00",
-    location: "Mikroişlemci Laboratuvarı 2",
-    description: "AVR Assembly dili ile mikrodenetleyici programlama, LED animasyonları ve 7-segment display uygulamaları."
+    location: "Lab 2",
+    description: "Robotik ve kodlama dünyasına ilk adımı atın! Bu atölyede uygulamalı projeler deneyimlenecek.",
+    capacity: 40
   },
   {
-    title: "Yapay Zeka ve Bilgisayarlı Görme Söyleşisi",
+    title: "Siber Güvenlik Söyleşisi",
     category: "Söyleşi",
-    capacity: 60,
-    date: "2026-10-27",
+    date: "05-12-2026",
     time: "13:00",
     location: "B Blok Amfi 1",
-    description: "Otonom araçlarda YOLOv11 nesne tespiti ve sensör füzyonu üzerine derin öğrenme teknolojileri sohbeti."
+    description: "Sektörden bir uzmanla güvenlik kariyeri üzerine sohbet.",
+    capacity: 50
   },
   {
-    title: "React ve TypeScript Web Teknolojileri Atölyesi",
+    title: "Web Tasarım Atölyesi",
     category: "Atölye",
-    capacity: 35,
-    date: "2026-11-03",
+    date: "12-12-2026",
     time: "15:00",
     location: "Bilgisayar Laboratuvarı 1",
-    description: "React Router v6, Context API ve TypeScript ile modern single-page web uygulaması geliştirme pratikleri."
+    description: "HTML ve CSS ile ilk kişisel sayfanı yap.",
+    capacity: 30
   },
   {
-    title: "Bilişim Vadisi Teknoloji Girişimciliği",
+    title: "Girişimcilik Söyleşisi",
     category: "Söyleşi",
-    capacity: 80,
-    date: "2026-11-10",
+    date: "18-12-2026",
     time: "13:30",
     location: "B Blok Amfi 2",
-    description: "BİGGVADİ programı kapsamında teknoloji odaklı girişim fikirlerinin kuluçka süreçlerine taşınması paneli."
+    description: "Genç girişimcilerle tanışma ve soru-cevap.",
+    capacity: 80
   },
   {
-    title: "İşletim Sistemleri ve Minimal Linux Semineri",
+    title: "Yapay Zeka Semineri",
     category: "Seminer",
-    capacity: 90,
-    date: "2026-11-17",
+    date: "24-12-2026",
     time: "14:00",
     location: "A Blok Konferans Salonu",
-    description: "Debian minimal mimarisi, RAM üzerinde çalışan canlı sistemler ve LUKS2 şifreleme yöntemleri incelemesi."
+    description: "Yapay zekanın güncel kullanım alanlarına genel bakış.",
+    capacity: 100
   }
 ];
