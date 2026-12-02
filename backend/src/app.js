@@ -1,5 +1,6 @@
 import express from "express";
 import cors from "cors";
+import authRoutes from "./routes/auth-routes.js";
 import eventRoutes from "./routes/event-routes.js";
 
 const app = express();
@@ -12,10 +13,11 @@ app.get("/health", (req, res) => {
   res.json({
     status: "ok",
     time: new Date().toISOString(),
-    student: "2516501815"
+    student: "2516501815",
   });
 });
 
+app.use("/auth", authRoutes);
 app.use("/events", eventRoutes);
 
 // 404 Route not found middleware
